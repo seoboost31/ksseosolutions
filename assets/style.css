@@ -903,3 +903,6 @@ a.text-link{text-decoration:underline;text-underline-offset:3px}
 .hero-pill .dot,.pill .dot{animation:none}
 .ht-card,.hero-team *{animation-duration:0s}
 .wa-float .wa-icon::before,.wa-float .wa-icon::after{display:none!important}
+
+.brand-logo{flex:none;height:40px;width:auto;display:block;border-radius:0}
+.footer .brand-logo{height:44px}
